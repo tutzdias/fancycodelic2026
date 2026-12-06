@@ -4,12 +4,20 @@
 const IMAGE_DURATION = 5000;
 
 const mediaPlaylist = [
-  { type: 'image', src: 'media/51 (148).jpg' },
   { type: 'image', src: 'media/Annunciation_(Leonardo)_(cropped).jpg' },
   { type: 'image', src: 'media/God2-Sistine_Chapel.png' },
   { type: 'image', src: 'media/Michelangelo\'s_Pieta_5450_cropncleaned_edit.jpg' },
   { type: 'image', src: 'media/Portrait-of-a-Lady-on-Fire-041.jpg' },
   { type: 'image', src: 'media/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.24 (1).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.24 (2).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.24.jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.25 (2).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.25 (3).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.25 (4).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.25 (5).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.26 (1).jpeg' },
+  { type: 'image', src: 'media/WhatsApp Image 2026-12-06 at 14.17.26 (2).jpeg' },
   { type: 'video', src: 'media/creed.mp4' },
   { type: 'image', src: 'media/estrada perdida.jpg' },
   { type: 'video', src: 'media/moments-will-be-lost.mp4' },
