@@ -66,6 +66,12 @@
     toggle();
   }, { passive: false });
 
+  // Shuffle playlist on load (Fisher-Yates)
+  for (let i = mediaPlaylist.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [mediaPlaylist[i], mediaPlaylist[j]] = [mediaPlaylist[j], mediaPlaylist[i]];
+  }
+
   if (mediaPlaylist.length > 0) {
     showMedia(0);
   }
