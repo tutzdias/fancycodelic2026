@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>fancycodelic birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       MEDIA STAGE — full-bleed B&W background
+       ══════════════════════════════════════════ -->
+  <div id="media-stage">
+    <img id="bg-image" src="" alt="" aria-hidden="true">
+    <video
+      id="bg-video"
+      muted
+      playsinline
+      autoplay
+      preload="auto"
+      aria-hidden="true"
+    ></video>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       1.0 DESKTOP HOME
+       ══════════════════════════════════════════ -->
+  <div id="desktop-home" class="screen desktop" aria-label="Home">
+    <div class="dh-top">fancycodelic</div>
+    <div class="dh-middle">
+      <span class="dh-left">TUTZ32</span>
+      <span class="dh-right">YAS28</span>
+    </div>
+    <div class="dh-bottom">birthday</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       1.1 DESKTOP INFO
+       ══════════════════════════════════════════ -->
+  <div id="desktop-info" class="screen desktop hidden" aria-label="Info">
+    <div class="di-top">12</div>
+    <div class="di-center">RUA SEPETIBA, 54 - SICILIANO</div>
+    <div class="di-bottom">12</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       2.0 MOBILE HOME
+       ══════════════════════════════════════════ -->
+  <div id="mobile-home" class="screen mobile" aria-label="Home">
+    <div class="mh-top">
+      <span class="pill mh-pill">12/12</span>
+    </div>
+    <div class="mh-center">
+      <div class="mh-word">fancy</div>
+      <div class="mh-word">codelic</div>
+      <div class="mh-word mh-word-sm">birthday</div>
+    </div>
+    <div class="mh-bottom">
+      <img src="names.svg" alt="YAS28 TUTZ32" class="mh-names-svg">
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       2.1 MOBILE INFO
+       ══════════════════════════════════════════ -->
+  <div id="mobile-info" class="screen mobile hidden" aria-label="Info">
+    <div class="mi-top-num">12</div>
+    <div class="mi-center-wrap">
+      <span class="pill mi-pill">
+        <span>RUA SEPETIBA, 54</span>
+        <span>SICILIANO</span>
+      </span>
+    </div>
+    <div class="mi-bottom-num">12</div>
+  </div>
+
+  <script src="js/mediaPlaylist.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
