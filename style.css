@@ -323,7 +323,7 @@ body {
 
 .mi-bottom-num {
   font-family: var(--font-display);
-  font-size: clamp(100px, 48vw, 260px);
+  font-size: 38vw;
   color: var(--red);
   line-height: 0.78;
   position: absolute;
